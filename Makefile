@@ -15,7 +15,8 @@ SRCS =	$(SRCS_DIR)/main.c \
 		$(SRCS_DIR)/agenda.c \
 		$(SRCS_DIR)/event.c \
 		$(SRCS_DIR)/shell.c \
-		$(SRCS_DIR)/exec.c
+		$(SRCS_DIR)/exec.c \
+		$(SRCS_DIR)/commands/exit.c
 
 BUILD_DIR = build
 OBJS_DIR = $(BUILD_DIR)/obj
