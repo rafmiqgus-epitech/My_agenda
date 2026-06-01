@@ -20,6 +20,7 @@ typedef struct {
 } agenda_t;
 
 bool init_agenda(agenda_t *agenda);
+void cleanup_agenda(agenda_t *agenda);
 
 #endif // !AGENDA_H_
 

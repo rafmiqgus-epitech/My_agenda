@@ -13,7 +13,9 @@ LDFLAGS =
 SRCS_DIR = src
 SRCS =	$(SRCS_DIR)/main.c \
 		$(SRCS_DIR)/agenda.c \
-		$(SRCS_DIR)/event.c
+		$(SRCS_DIR)/event.c \
+		$(SRCS_DIR)/shell.c \
+		$(SRCS_DIR)/exec.c
 
 BUILD_DIR = build
 OBJS_DIR = $(BUILD_DIR)/obj

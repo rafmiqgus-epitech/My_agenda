@@ -20,7 +20,6 @@ typedef enum {
 } shell_status_t;
 
 typedef struct {
-    bool running;
     char *line;
     agenda_t *agenda;
     ssize_t nread;
@@ -28,5 +27,6 @@ typedef struct {
 } shell_t;
 
 bool init_shell(shell_t *shell, agenda_t *agenda);
+void cleanup_shell(shell_t *shell);
 
 #endif // !SHELL_H_

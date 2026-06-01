@@ -7,6 +7,7 @@
 
 #include <stdio.h>
 #include <stdbool.h>
+#include <stdlib.h>
 
 #include "agenda.h"
 
@@ -19,4 +20,18 @@ bool init_agenda(agenda_t *agenda)
     agenda->events = NULL;
     agenda->count = 0;
     return true;
+}
+
+void cleanup_agenda(agenda_t *agenda)
+{
+    event_t *current = agenda->events;
+    event_t *next = NULL;
+
+    if (agenda == NULL)
+        return;
+    for (; current != NULL; current = next) {
+        next = current->next;
+        free(current->title);
+        free(current);
+    }
 }

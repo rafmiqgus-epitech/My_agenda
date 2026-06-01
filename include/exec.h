@@ -8,16 +8,18 @@
 #ifndef EXEC_H_
     #define EXEC_H_
 
+    #include <stdbool.h>
+
     #include "agenda.h"
-#include <stdbool.h>
+    #include "shell.h"
 
 typedef struct {
     char *name;
     bool (*handler)(agenda_t *agenda, char **args);
 } command_t;
 
-const command_t G_COMMANDS[] = {
-    {NULL, NULL}
-};
+extern const command_t G_COMMANDS[];
+
+shell_status_t exec_command(shell_t *shell);
 
 #endif // !EXEC_H_
